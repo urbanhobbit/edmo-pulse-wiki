@@ -1,7 +1,7 @@
 ---
 title: "EDMO Weekly Pulse Wiki"
 created: 2026-07-08
-updated: 2026-11-19
+updated: 2026-11-26
 type: index
 ---
 
@@ -56,11 +56,15 @@ Weekly Pulse, Avrupa dezenformasyon ortamındaki güncel trendleri, vakaları ve
 | November 12, 2026 | [[raw/2026-11-12-edmo-pulse.md|The greatest threat to European information integrity is coming from the U.S. and the European far right]] |
 | November 19, 2026 | [[raw/2026-11-19-edmo-pulse.md|How disinformation exploited the Kraków tragedy to attack the usual targets, and how Elon Musk made things worse]] |
 
-## Aylık Yayınlar (1)
+## Aylık Yayınlar (5)
 
 | Tarih | Yayın | Başlık |
 |---|---|---|
 | October 29, 2026 | Signals & Noise (monthly) | [[raw/2026-10-29-edmo-monthly-signals-noise.md|The Factory of Discord: How Foreign Actors Exploit Social Unrest in Europe]] |
+| November 25, 2026 | Signals & Noise (monthly) | [[raw/2026-11-25-edmo-monthly-signals-noise-spain.md|Anticipating Disinformation Campaigns to Protect Democracy: Insights from the General Elections in Spain]] |
+| November 25, 2026 | Signals & Noise (monthly) | [[raw/2026-11-25-edmo-monthly-signals-noise-anxiety-capture.md|Anxiety Capture Is Reshaping Disinformation in Europe]] |
+| November 24, 2026 | Signals & Noise (monthly) | [[raw/2026-11-24-edmo-monthly-signals-noise-ai-schools.md|Schools Are Not Ready for AI Disinformation: What Italy can learn from Estonia and Finland]] |
+| November 25, 2026 | Media Literacy Digest (monthly) | [[raw/2026-11-25-edmo-monthly-media-literacy-digest.md|EDMO Media Literacy Digest — November 2026]] |
 
 ## Künye
 

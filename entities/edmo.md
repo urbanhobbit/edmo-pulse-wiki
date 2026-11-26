@@ -1,7 +1,7 @@
 ---
 title: "European Digital Media Observatory (EDMO)"
 created: 2026-04-16
-updated: 2026-11-19
+updated: 2026-11-26
 type: entity
 tags:
   - institution
@@ -98,3 +98,7 @@ AB'nin en büyük disiplinlerarası dezenformasyonla mücadele ağı. **European
 ## Monthly Publications
 
 - [[raw/2026-10-29-edmo-monthly-signals-noise.md|October 29, 2026 — Signals & Noise (monthly): The Factory of Discord: How Foreign Actors Exploit Social Unrest in Europe]]
+- [[raw/2026-11-25-edmo-monthly-signals-noise-spain.md|November 25, 2026 — Signals & Noise (monthly): Anticipating Disinformation Campaigns to Protect Democracy: Insights from the General Elections in Spain]]
+- [[raw/2026-11-25-edmo-monthly-signals-noise-anxiety-capture.md|November 25, 2026 — Signals & Noise (monthly): Anxiety Capture Is Reshaping Disinformation in Europe]]
+- [[raw/2026-11-24-edmo-monthly-signals-noise-ai-schools.md|November 24, 2026 — Signals & Noise (monthly): Schools Are Not Ready for AI Disinformation: What Italy can learn from Estonia and Finland]]
+- [[raw/2026-11-25-edmo-monthly-media-literacy-digest.md|November 25, 2026 — Media Literacy Digest (monthly): EDMO Media Literacy Digest — November 2026]]

@@ -29,7 +29,12 @@
     "https://edmo.eu/publications/violence-in-france-the-far-right-blames-ethnicity-and-religion-to-promote-remigration/",
     "https://edmo.eu/publications/ukraine-strikes-on-yandex-and-russian-trolls-facts-propaganda-and-doubts/",
     "https://edmo.eu/publications/brazil-serbia-israel-election-related-disinformation-from-trump-and-putins-playbook/",
-    "https://edmo.eu/publications/polands-constitutional-crisis-between-foreign-interference-and-genuine-alignments/"
+    "https://edmo.eu/publications/polands-constitutional-crisis-between-foreign-interference-and-genuine-alignments/",
+    "https://edmo.eu/blog/anticipating-disinformation-campaigns-to-protect-democracy-insights-from-the-general-elections-in-spain/",
+    "https://edmo.eu/blog/anxiety-capture-is-reshaping-disinformation-in-europe/",
+    "https://edmo.eu/blog/schools-are-not-ready-for-ai-disinformation/",
+    "https://edmo.eu/publications/media-literacy-digest-november-26%e2%80%b2/",
+    "https://edmo.eu/publications/best-of-fact-checking-map-november-26/"
   ],
   "known_titles": [
     "How disinformation exploited the Kraków tragedy to attack the usual targets, and how Elon Musk made things worse",
@@ -61,12 +66,18 @@
     "Violence in France: The Far-Right Blames Ethnicity and Religion to Promote “Remigration”",
     "Ukraine strikes on Yandex and Russian trolls: facts, propaganda and doubts",
     "Brazil, Serbia, Israel: Election-related disinformation from Trump and Putin’s playbook",
-    "Poland’s constitutional crisis: between foreign interference and genuine alignments"
+    "Poland’s constitutional crisis: between foreign interference and genuine alignments",
+    "Anticipating Disinformation Campaigns to Protect Democracy: Insights from the General Elections in Spain",
+    "Anxiety Capture Is Reshaping Disinformation in Europe",
+    "Schools Are Not Ready for AI Disinformation",
+    "Media Literacy Digest – November 26′",
+    "Best of Fact-checking Map – November 26′"
   ],
-  "last_checked": "2026-11-19T16:00:00Z",
+  "last_checked": "2026-11-26T16:00:00Z",
   "last_new_issue": "2026-11-19",
   "reviewed_not_ingested": [
     "https://edmo.eu/publications/the-russian-operation-matryoshka-launches-a-campaign-to-interfere-in-the-november-29-elections-in-spain-catalan-separatism-european-collapse-and-the-housing-crisis/",
     "https://edmo.eu/publications/the-baseless-story-that-rape-rates-are-rising-because-of-immigration/"
-  ]
+  ],
+  "last_new_monthly": "2026-11-25"
 }

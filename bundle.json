@@ -7,7 +7,7 @@
         "type": "entity",
         "color": "#3b82f6",
         "description": "European Digital Media Observatory",
-        "degree": 43
+        "degree": 47
       }
     },
     {
@@ -16,7 +16,7 @@
         "label": "Dezenformasyon",
         "type": "concept",
         "color": "#ef4444",
-        "degree": 31,
+        "degree": 35,
         "description": "Kavram: Dezenformasyon"
       }
     },
@@ -26,7 +26,7 @@
         "label": "Se\u00e7im Dezenformasyonu",
         "type": "concept",
         "color": "#f59e0b",
-        "degree": 23,
+        "degree": 24,
         "description": "Kavram: Se\u00e7im Dezenformasyonu"
       }
     },
@@ -36,7 +36,7 @@
         "label": "AI \u00dcretimi \u0130\u00e7erik",
         "type": "concept",
         "color": "#8b5cf6",
-        "degree": 22,
+        "degree": 26,
         "description": "Kavram: AI \u00dcretimi \u0130\u00e7erik"
       }
     },
@@ -46,7 +46,7 @@
         "label": "\u0130klim Dezenformasyonu",
         "type": "concept",
         "color": "#10b981",
-        "degree": 7,
+        "degree": 8,
         "description": "Kavram: \u0130klim Dezenformasyonu"
       }
     },
@@ -66,7 +66,7 @@
         "label": "Platform Y\u00f6neti\u015fimi",
         "type": "concept",
         "color": "#06b6d4",
-        "degree": 16,
+        "degree": 18,
         "description": "Kavram: Platform Y\u00f6neti\u015fimi"
       }
     },
@@ -86,7 +86,7 @@
         "label": "Medya Okuryazarl\u0131\u011f\u0131",
         "type": "concept",
         "color": "#14b8a6",
-        "degree": 3,
+        "degree": 6,
         "description": "Kavram: Medya Okuryazarl\u0131\u011f\u0131"
       }
     },
@@ -116,7 +116,7 @@
         "label": "Ayl\u0131k Yay\u0131nlar",
         "type": "concept",
         "color": "#f43f5e",
-        "degree": 2,
+        "degree": 6,
         "description": "Kavram: Ayl\u0131k Yay\u0131nlar"
       }
     },
@@ -126,7 +126,7 @@
         "label": "Yabanc\u0131 M\u00fcdahale",
         "type": "concept",
         "color": "#6366f1",
-        "degree": 4,
+        "degree": 5,
         "description": "Kavram: Yabanc\u0131 M\u00fcdahale"
       }
     },
@@ -208,7 +208,7 @@
         "label": "November 2026",
         "type": "concept",
         "color": "#64748b",
-        "degree": 3
+        "degree": 7
       }
     },
     {
@@ -580,6 +580,54 @@
         "full_title": "MONTHLY \u00b7 The Factory of Discord: How Foreign Actors Exploit S",
         "description": "Monthly EDMO overview: European protests (France, Italy, Spain, Belgium, Portugal, Greece) mix legitimate grievances with manipulation. Documented foreign exploitation, but no evidence of a single com",
         "url": "https://edmo.eu/blog/the-factory-of-discord-how-foreign-actors-exploit-social-unrest-in-europe/",
+        "degree": 7
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "label": "November 25 2026",
+        "type": "raw_article",
+        "color": "#f43f5e",
+        "full_title": "MONTHLY \u00b7 Anticipating Disinformation Campaigns to Protect Dem",
+        "description": "Cesarini frames Spain's 29 November election as a test of anticipation over reaction: disinformation as cognitive erosion, not persuasion. IBERIFIER's 1 November report finds 33% trust in news and 74%",
+        "url": "https://edmo.eu/blog/anticipating-disinformation-campaigns-to-protect-democracy-insights-from-the-general-elections-in-spain/",
+        "degree": 8
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "label": "November 25 2026",
+        "type": "raw_article",
+        "color": "#f43f5e",
+        "full_title": "MONTHLY \u00b7 Anxiety Capture Is Reshaping Disinformation in Europ",
+        "description": "Ripple Research's Ravi Sreenath argues European disinformation now works by 'anxiety capture': a genuine fear plus three falsehoods \u2014 a false cause, a false culprit, a false remedy. Climate-opposition",
+        "url": "https://edmo.eu/blog/anxiety-capture-is-reshaping-disinformation-in-europe/",
+        "degree": 7
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "label": "November 24 2026",
+        "type": "raw_article",
+        "color": "#f43f5e",
+        "full_title": "MONTHLY \u00b7 Schools Are Not Ready for AI Disinformation: What It",
+        "description": "EUI's Francesco Gallo, drawing on 30 policy documents and 14 expert interviews, argues Italian schools have initiatives but no architecture. Digital citizenship sits in compulsory civic education and ",
+        "url": "https://edmo.eu/blog/schools-are-not-ready-for-ai-disinformation/",
+        "degree": 6
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "label": "November 25 2026",
+        "type": "raw_article",
+        "color": "#f43f5e",
+        "full_title": "MONTHLY \u00b7 EDMO Media Literacy Digest \u2014 November 2026",
+        "description": "November digest of the EDMO hub network: ADMO's Heritage Caf\u00e9 on Dubrovnik's Stradun (3 November, UNESCO MIL Cities); BENEDMO's two-day FIMI training with Mediawijs, Media & Learning and the Swedish P",
+        "url": "https://edmo.eu/publications/media-literacy-digest-november-26%e2%80%b2/",
         "degree": 7
       }
     }
@@ -2077,6 +2125,230 @@
       "data": {
         "id": "2026-10-29-edmo-monthly-signals-noise-monthly-reports",
         "source": "2026-10-29-edmo-monthly-signals-noise",
+        "target": "monthly-reports",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "edmo-2026-11-25-edmo-monthly-signals-noise-spain",
+        "source": "edmo",
+        "target": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "label": "published"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-nov-2026",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "nov-2026",
+        "label": "in"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-disinformation",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "disinformation",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-elections",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "elections",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-foreign-interference",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "foreign-interference",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-platform-governance",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "platform-governance",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-ai-content",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "ai-content",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-spain-monthly-reports",
+        "source": "2026-11-25-edmo-monthly-signals-noise-spain",
+        "target": "monthly-reports",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "edmo-2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "source": "edmo",
+        "target": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "label": "published"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture-nov-2026",
+        "source": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "target": "nov-2026",
+        "label": "in"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture-disinformation",
+        "source": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "target": "disinformation",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture-climate-disinfo",
+        "source": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "target": "climate-disinfo",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture-ai-content",
+        "source": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "target": "ai-content",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture-media-literacy",
+        "source": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "target": "media-literacy",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture-monthly-reports",
+        "source": "2026-11-25-edmo-monthly-signals-noise-anxiety-capture",
+        "target": "monthly-reports",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "edmo-2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "source": "edmo",
+        "target": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "label": "published"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-24-edmo-monthly-signals-noise-ai-schools-nov-2026",
+        "source": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "target": "nov-2026",
+        "label": "in"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-24-edmo-monthly-signals-noise-ai-schools-disinformation",
+        "source": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "target": "disinformation",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-24-edmo-monthly-signals-noise-ai-schools-ai-content",
+        "source": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "target": "ai-content",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-24-edmo-monthly-signals-noise-ai-schools-media-literacy",
+        "source": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "target": "media-literacy",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-24-edmo-monthly-signals-noise-ai-schools-monthly-reports",
+        "source": "2026-11-24-edmo-monthly-signals-noise-ai-schools",
+        "target": "monthly-reports",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "edmo-2026-11-25-edmo-monthly-media-literacy-digest",
+        "source": "edmo",
+        "target": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "label": "published"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest-nov-2026",
+        "source": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "target": "nov-2026",
+        "label": "in"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest-disinformation",
+        "source": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "target": "disinformation",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest-media-literacy",
+        "source": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "target": "media-literacy",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest-ai-content",
+        "source": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "target": "ai-content",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest-platform-governance",
+        "source": "2026-11-25-edmo-monthly-media-literacy-digest",
+        "target": "platform-governance",
+        "label": "about"
+      }
+    },
+    {
+      "data": {
+        "id": "2026-11-25-edmo-monthly-media-literacy-digest-monthly-reports",
+        "source": "2026-11-25-edmo-monthly-media-literacy-digest",
         "target": "monthly-reports",
         "label": "about"
       }
