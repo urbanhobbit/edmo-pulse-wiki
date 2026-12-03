@@ -34,7 +34,9 @@
     "https://edmo.eu/blog/anxiety-capture-is-reshaping-disinformation-in-europe/",
     "https://edmo.eu/blog/schools-are-not-ready-for-ai-disinformation/",
     "https://edmo.eu/publications/media-literacy-digest-november-26%e2%80%b2/",
-    "https://edmo.eu/publications/best-of-fact-checking-map-november-26/"
+    "https://edmo.eu/publications/best-of-fact-checking-map-november-26/",
+    "https://edmo.eu/publications/the-cop31-failure-and-how-climate-disinformation-makes-us-numb/",
+    "https://edmo.eu/publications/stop-the-grinches-debunking-and-pre-bunking-christmas-disinformation/"
   ],
   "known_titles": [
     "How disinformation exploited the Kraków tragedy to attack the usual targets, and how Elon Musk made things worse",
@@ -71,10 +73,12 @@
     "Anxiety Capture Is Reshaping Disinformation in Europe",
     "Schools Are Not Ready for AI Disinformation",
     "Media Literacy Digest – November 26′",
-    "Best of Fact-checking Map – November 26′"
+    "Best of Fact-checking Map – November 26′",
+    "The COP31 failure, and how climate disinformation makes us numb",
+    "Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation"
   ],
-  "last_checked": "2026-11-26T16:00:00Z",
-  "last_new_issue": "2026-11-19",
+  "last_checked": "2026-12-03T16:05:00Z",
+  "last_new_issue": "2026-12-03",
   "reviewed_not_ingested": [
     "https://edmo.eu/publications/the-russian-operation-matryoshka-launches-a-campaign-to-interfere-in-the-november-29-elections-in-spain-catalan-separatism-european-collapse-and-the-housing-crisis/",
     "https://edmo.eu/publications/the-baseless-story-that-rape-rates-are-rising-because-of-immigration/"

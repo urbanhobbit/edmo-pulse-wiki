@@ -1,7 +1,7 @@
 ---
 title: "European Digital Media Observatory (EDMO)"
 created: 2026-04-16
-updated: 2026-11-26
+updated: 2026-12-03
 type: entity
 tags:
   - institution
@@ -40,6 +40,8 @@ sources:
   - raw/2026-11-05-edmo-pulse.md
   - raw/2026-11-12-edmo-pulse.md
   - raw/2026-11-19-edmo-pulse.md
+  - raw/2026-11-27-edmo-pulse.md
+  - raw/2026-12-03-edmo-pulse.md
 ---
 
 # European Digital Media Observatory (EDMO)
@@ -94,6 +96,8 @@ AB'nin en büyük disiplinlerarası dezenformasyonla mücadele ağı. **European
 - [[raw/2026-11-05-edmo-pulse.md|November 5, 2026 — Poland’s constitutional crisis: between foreign interference and genuine alignments]]
 - [[raw/2026-11-12-edmo-pulse.md|November 12, 2026 — The greatest threat to European information integrity is coming from the U.S. and the European far right]]
 - [[raw/2026-11-19-edmo-pulse.md|November 19, 2026 — How disinformation exploited the Kraków tragedy to attack the usual targets, and how Elon Musk made things worse]]
+- [[raw/2026-11-27-edmo-pulse.md|November 27, 2026 — The COP31 failure, and how climate disinformation makes us numb]]
+- [[raw/2026-12-03-edmo-pulse.md|December 3, 2026 — Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation]]
 
 ## Monthly Publications
 
