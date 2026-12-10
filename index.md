@@ -1,7 +1,7 @@
 ---
 title: "EDMO Weekly Pulse Wiki"
 created: 2026-07-08
-updated: 2026-12-03
+updated: 2026-12-10
 type: index
 ---
 
@@ -21,7 +21,7 @@ Weekly Pulse, Avrupa dezenformasyon ortamındaki güncel trendleri, vakaları ve
 - **GLOBAL PULSE** — Küresel dezenformasyon anlatıları
 - **ON A DIFFERENT NOTE** — İlgili konularda kısa analizler
 
-## Tüm Sayılar (32)
+## Tüm Sayılar (33)
 
 | Tarih | Başlık |
 |---|---|
@@ -57,6 +57,7 @@ Weekly Pulse, Avrupa dezenformasyon ortamındaki güncel trendleri, vakaları ve
 | November 19, 2026 | [[raw/2026-11-19-edmo-pulse.md|How disinformation exploited the Kraków tragedy to attack the usual targets, and how Elon Musk made things worse]] |
 | November 27, 2026 | [[raw/2026-11-27-edmo-pulse.md|The COP31 failure, and how climate disinformation makes us numb]] |
 | December 3, 2026 | [[raw/2026-12-03-edmo-pulse.md|Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation]] |
+| December 10, 2026 | [[raw/2026-12-10-edmo-pulse.md|Fake British/French conversation, real Russian victimhood]] |
 
 ## Aylık Yayınlar (5)
 
