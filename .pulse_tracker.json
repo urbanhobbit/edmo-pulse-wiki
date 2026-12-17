@@ -1,5 +1,6 @@
 {
   "known_urls": [
+    "https://edmo.eu/publications/33-pulses-later-almost-a-year-of-disinformation-in-review/",
     "https://edmo.eu/publications/fake-british-french-conversation-real-russian-victimhood/",
     "https://edmo.eu/publications/how-disinformation-exploited-the-krakow-tragedy-to-attack-the-usual-targets-and-how-elon-musk-made-things-worse/",
     "https://edmo.eu/publications/the-greatest-threat-to-european-information-integrity-is-coming-from-the-u-s-and-the-european-far-right/",
@@ -40,6 +41,7 @@
     "https://edmo.eu/publications/stop-the-grinches-debunking-and-pre-bunking-christmas-disinformation/"
   ],
   "known_titles": [
+    "33 Pulses later: (Almost) a year of disinformation in review",
     "Fake British/French conversation, real Russian victimhood",
     "How disinformation exploited the Kraków tragedy to attack the usual targets, and how Elon Musk made things worse",
     "The greatest threat to European information integrity is coming from the U.S. and the European far right",
@@ -79,8 +81,8 @@
     "The COP31 failure, and how climate disinformation makes us numb",
     "Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation"
   ],
-  "last_checked": "2026-12-10T16:02:00Z",
-  "last_new_issue": "2026-12-10",
+  "last_checked": "2026-12-17T16:00:00Z",
+  "last_new_issue": "2026-12-17",
   "reviewed_not_ingested": [
     "https://edmo.eu/publications/the-russian-operation-matryoshka-launches-a-campaign-to-interfere-in-the-november-29-elections-in-spain-catalan-separatism-european-collapse-and-the-housing-crisis/",
     "https://edmo.eu/publications/the-baseless-story-that-rape-rates-are-rising-because-of-immigration/"

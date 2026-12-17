@@ -1,7 +1,7 @@
 ---
 title: "European Digital Media Observatory (EDMO)"
 created: 2026-04-16
-updated: 2026-12-10
+updated: 2026-12-17
 type: entity
 tags:
   - institution
@@ -43,6 +43,7 @@ sources:
   - raw/2026-11-27-edmo-pulse.md
   - raw/2026-12-03-edmo-pulse.md
   - raw/2026-12-10-edmo-pulse.md
+  - raw/2026-12-17-edmo-pulse.md
 ---
 
 # European Digital Media Observatory (EDMO)
@@ -100,6 +101,7 @@ AB'nin en büyük disiplinlerarası dezenformasyonla mücadele ağı. **European
 - [[raw/2026-11-27-edmo-pulse.md|November 27, 2026 — The COP31 failure, and how climate disinformation makes us numb]]
 - [[raw/2026-12-03-edmo-pulse.md|December 3, 2026 — Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation]]
 - [[raw/2026-12-10-edmo-pulse.md|December 10, 2026 — Fake British/French conversation, real Russian victimhood]]
+- [[raw/2026-12-17-edmo-pulse.md|December 17, 2026 — 33 Pulses later: (Almost) a year of disinformation in review]]
 
 ## Monthly Publications
 
